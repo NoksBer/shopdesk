@@ -25,6 +25,8 @@ Version 6 adds: **self-service shop sign-up**, a **cash ledger** and **time trac
 
 **Print Pricing (v0.2.0):** a new page (Records > Print Pricing) for 3D printing work. It has a calculator (full quote or a ballpark from just material, grams and hours), shipping, rush fee, tax and deposit lines, cost / price / profit / margin / profit per print hour for the whole job and per piece, and saved quotes that are locked snapshots (later changes to rates, printers or materials never change them). Settings, printers (starter printer `Kiln`, Elegoo Centauri 2) and materials (PLA, PETG, ABS/ASA, TPU with placeholder prices) are editable on the same page. Anyone who can view services can calculate; changing settings, printers, materials or saving quotes needs the services edit permission (owner and manager). The math is in `shopdesk/printcalc.py`.
 
+**3D printing shop type (v0.2.1):** a new choice on the Create your shop form. A new shop of this type starts with the Queue stages Quote, Approved, Queued, Printing, Post-processing, Ready and Delivered, and the service types Custom print, Replacement part, Design / CAD work, Bulk run and Marketplace sale (price 0.00: set your own). Print Pricing is available to every shop type. Custom ticket fields (material, color, grams and so on) are not part of this release.
+
 ## Layout (same as Plateful)
 
 ```

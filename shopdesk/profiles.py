@@ -140,6 +140,23 @@ PROFILES = {
              "note": "1 year check-in: ask how the tint is holding up and remind them of their warranty."},
         ],
     },
+    "printing_3d": {
+        "label": "3D printing",
+        "terminology": {"item": "Item", "items": "Items"},
+        "equipment_fields": [_f("item_type", "Type"), _f("model", "Model / design name")],
+        "intake_checklist": [],
+        "service_templates": ["Custom print", "Replacement part", "Design / CAD work", "Bulk run", "Marketplace sale"],
+        "starter_services": ["Custom print", "Replacement part", "Design / CAD work", "Bulk run", "Marketplace sale"],
+        "statuses": [
+            ("Quote", "Quote", 0),
+            ("Approved", "Approved", 0),
+            ("Queued", "In the print queue", 0),
+            ("Printing", "Printing", 0),
+            ("Post-processing", "Finishing", 0),
+            ("Ready", "Ready", 0),
+            ("Delivered", "Delivered", 1),
+        ],
+    },
     "custom": {
         "label": "Other / custom",
         "terminology": {"item": "Item", "items": "Items"},

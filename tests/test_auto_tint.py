@@ -11,7 +11,7 @@ SERVICES = ["Full vehicle tint", "Front two windows", "Rear windows", "Windshiel
 STATUSES = [("Quote Requested", 0), ("Scheduled", 0), ("Checked In", 0), ("In Progress", 0), ("Quality Check", 0),
             ("Ready for Pickup", 0), ("Completed / Closed", 1), ("Cancelled / No-show", 1)]
 FIELDS = ["year", "make", "model", "color", "license_plate", "vin", "film_brand", "film_type", "shade_percent", "warranty_term"]
-OTHER_TYPES = [k for k in PROFILES if k != TINT]
+OTHER_TYPES = [k for k in PROFILES if k not in (TINT, "printing_3d")]      # types without starter data (3D printing has its own tests)
 
 
 def snapshot(ts, tenant_id):
