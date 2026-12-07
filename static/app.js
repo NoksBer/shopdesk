@@ -174,7 +174,7 @@ function drawNav(active) {
   const items = [link(["#/dashboard", "Dashboard"])];
   if (can("tickets.read")) items.push(link(["#/board", "Queue"]), link(["#/tickets", jw("Tickets")]), link(["#/calendar", "Calendar"]));
   items.push(group("Records", [...only("customers.read", ["#/customers", "Customers"]), ...only("inventory.read", ["#/inventory", "Inventory"]),
-    ...only("services.read", ["#/services", "Services"]), ...only("time.write", ["#/time", "Time"])]));
+    ...only("services.read", ["#/services", "Services"]), ...only("services.read", ["#/print-pricing", "Print Pricing"]), ...only("time.write", ["#/time", "Time"])]));
   items.push(group("Billing", [...only("invoices.read", ["#/invoices", "Invoices"]), ...only("ledger.read", ["#/ledger", "Ledger"])]));
   items.push(group("⚙", [...only("audit.read", ["#/activity", "Activity"]), ["#/settings", "Settings"]],
     { right: true, aria: "Activity and settings" }));
@@ -198,6 +198,7 @@ async function route() {
   else if (path === "#/time" && can("time.write")) { active = "#/time"; view = timeView; }
   else if (path === "#/inventory" && can("inventory.read")) { active = "#/inventory"; view = inventoryView; }
   else if (path === "#/services" && can("services.read")) { active = "#/services"; view = servicesView; }
+  else if (path === "#/print-pricing" && can("services.read")) { active = "#/print-pricing"; view = printPricingView; }
   else if (hash.startsWith("#/tickets/") && can("tickets.read")) { active = "#/tickets"; view = () => ticketDetail(decodeURIComponent(hash.slice(10))); }
   else if (hash.startsWith("#/tickets") && can("tickets.read")) { active = "#/tickets"; view = ticketsView; }
   else if (hash.startsWith("#/customers/") && can("customers.read")) { active = "#/customers"; view = () => customerDetail(decodeURIComponent(hash.slice(12))); }

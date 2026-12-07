@@ -63,6 +63,7 @@ Legend: [x] implemented AND tested (tests run and passing), [~] written, NOT yet
       full-width Tickets table with side panel, tickets status-filter fix, invoice-to-ticket link, customer history with invoices.
 - [~] v0.1.1. Shop type 'Auto tinting / window film' as profile data (vehicle fields, statuses, starter services at 0.00, touch base presets), seeded once at shop creation.
 - [~] v0.1.2. Auto tinting profile: Job wording, job location, due time, vehicle examples, phone layout (tenant migration 0014).
+- [~] v0.2.0. Print Pricing calculator (tenant migration 0015: printers, materials, print_settings, print_quotes), saved locked quotes, page #/print-pricing.
 - [ ] 10. Tenant-isolation tests for every new route (existing suite covers steps 1-4 routes)
 - [~] 11. Installer (`install/shopdesk.sh`): written, never run on Proxmox
 - [ ] 12. Restore test on a clean container

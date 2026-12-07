@@ -403,3 +403,14 @@ details.ticket-edit summary { cursor: pointer; font-weight: 600; }
   body.mobile-first .tk-table td:nth-child(1) { grid-column: 1 / -1; }
   body.mobile-first .tk-table td:nth-child(8), body.mobile-first .tk-table td:nth-child(9) { display: none; }
 }
+/* ---- v0.2.0: Print Pricing page ---- */
+.pp-grid { display: grid; grid-template-columns: minmax(260px, 380px) minmax(0, 1fr); gap: 1.2rem; align-items: start; }
+.pp-pair { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.pp-fields { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .6rem; }
+.pp-table { width: 100%; border-collapse: collapse; margin: .4rem 0; }
+.pp-table td, .pp-table th { padding: .3rem .4rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.pp-num { text-align: right !important; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pp-strong td { font-weight: 700; }
+.pp-hidden { display: none; }
+.pp-save { margin-top: 1rem; display: grid; gap: .5rem; }
+@media (max-width: 800px) { .pp-grid { grid-template-columns: 1fr; } }

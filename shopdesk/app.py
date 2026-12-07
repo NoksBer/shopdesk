@@ -94,7 +94,7 @@ class App:
         self.router = Router()
         from .modules import (accounts, branding, business, customers, dashboard, equipment, inventory, invoices,
                               platform_admin, services, team, tickets)
-        from .modules import calitems, importer, ledger, ticketnotes, timetracking, touchbases, updates
+        from .modules import calitems, importer, ledger, printpricing, ticketnotes, timetracking, touchbases, updates
         from .updater import UpdateChecker
         self.update_checker = UpdateChecker(config)
         updates.register(self.router)
@@ -105,6 +105,7 @@ class App:
         touchbases.register(self.router)
         calitems.register(self.router)
         importer.register(self.router)
+        printpricing.register(self.router)
         accounts.register(self.router)
         dashboard.register(self.router)
         business.register(self.router)

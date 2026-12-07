@@ -23,6 +23,8 @@ Version 6 adds: **self-service shop sign-up**, a **cash ledger** and **time trac
 
 **Auto tinting profile update (v0.1.2):** for the Auto tinting / window film shop type only, tickets are called **Jobs** everywhere, new jobs have a **Where will job take place** field and a **due time** next to the due date, the example texts are about vehicles and window film, and the app has a phone-friendly layout (large touch targets, one-column forms, jobs shown as cards). Other shop types look and behave exactly as before. These settings live in `shopdesk/profiles.py` (terminology, `ticket_options`).
 
+**Print Pricing (v0.2.0):** a new page (Records > Print Pricing) for 3D printing work. It has a calculator (full quote or a ballpark from just material, grams and hours), shipping, rush fee, tax and deposit lines, cost / price / profit / margin / profit per print hour for the whole job and per piece, and saved quotes that are locked snapshots (later changes to rates, printers or materials never change them). Settings, printers (starter printer `Kiln`, Elegoo Centauri 2) and materials (PLA, PETG, ABS/ASA, TPU with placeholder prices) are editable on the same page. Anyone who can view services can calculate; changing settings, printers, materials or saving quotes needs the services edit permission (owner and manager). The math is in `shopdesk/printcalc.py`.
+
 ## Layout (same as Plateful)
 
 ```
